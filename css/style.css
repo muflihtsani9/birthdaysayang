@@ -699,6 +699,7 @@ section {
   object-position: center;
   display: block;
   transition: transform 0.6s var(--easing-silk);
+  filter: grayscale(100%);
 }
 
 .gallery__card:hover .gallery__photo {

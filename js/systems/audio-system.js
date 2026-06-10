@@ -18,7 +18,7 @@ const playlist = [
     artist:    'nadine hamizah',
     file:      'music/song1.mp3',
     cover:     'assets/music-cover/song1.jpeg',
-    startTime: 0,       // seconds — where playback begins
+    startTime: 32,       // seconds — where playback begins
     endTime:   null,    // seconds — where it ends/loops (null = full track)
     loopStart: null,    // loop rewind point (null = startTime)
     volume:    0.75,
@@ -741,6 +741,7 @@ const UI = (() => {
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: grayscale(100%);
   transition: transform 0.6s cubic-bezier(.23,1,.32,1), filter 0.4s ease;
 }
 #cp-root:hover .cp-cover { transform: scale(1.03); }
